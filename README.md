@@ -1,6 +1,3 @@
-# API-Authorization-Harness-README
-
-
 # API Authorization Harness
 
 A Python tool that checks whether a REST API follows its access rules. For example, if a document belongs to one tenant (a customer or workspace), users in another tenant should be denied access. The harness compares what happened with what the configured rule says should happen, then saves the evidence behind the result.
