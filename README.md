@@ -2,6 +2,8 @@
 
 A Python tool that checks whether a REST API follows its access rules. For example, if a document belongs to one tenant (a customer or workspace), users in another tenant should be denied access. The harness compares what happened with what the configured rule says should happen, then saves the evidence behind the result.
 
+This repository is a public overview of the API Authorization Harness. The source code, test fixtures, and full reports are maintained in a separate private repository.
+
 ## Current capabilities
 
 - **Read an API specification.** The OpenAPI inventory lists supported routes, HTTP methods, and parameters. It supports a subset of OpenAPI 3.0 and 3.1, including references within the same file.
